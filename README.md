@@ -17,9 +17,9 @@
 
 ## Start Here
 
-Looking for Kentucky geospatial data or licensing information? Start with these two sites, where our publicly available geospatial data can be downloaded at no cost, with no login or request form:
+Looking for Kentucky geospatial data or licensing information? Start with these two sites, where our publicly available geospatial data can be accessed and downloaded at no cost, with no login or request form:
 
-- **[KyGovMaps Open Data Portal](https://opengisdata.ky.gov/)**: Kentucky authoritative datasets and services, searchable by keyword or location.
+- **[KyGovMaps Open Data Portal](https://opengisdata.ky.gov/)**: The Commonwealth of Kentucky's authoritative datasets and services, searchable by keyword or location.
 - **[KyFromAbove](https://registry.opendata.aws/kyfromabove)**: statewide aerial photography, lidar, and elevation data.
 
 **Is the data I need available?** If it is on one of these sites, yes. If you can't find it on either one, we do not have it available for distribution, and we are unable to create, locate, or custom-process data on request.
@@ -28,7 +28,7 @@ Looking for Kentucky geospatial data or licensing information? Start with these 
 
 **Found our data somewhere else?** If you found it through ArcGIS Online or one of our web services, please refer to these two sites for the current metadata and license.
 
-All data is provided "as is" and "as available," without warranty of any kind. See [Data Availability](#data-availability) and  [Warranties and Liability](#warranties-and-liability).
+All data is provided "as is" and "as available," without warranty of any kind. See the sections on [Data Availability](#data-availability) and  [Warranties and Liability](#warranties-and-liability).
 
 ## Definitions
 
@@ -42,7 +42,7 @@ All data is provided "as is" and "as available," without warranty of any kind. S
 
 ## Data Availability
 
-Data is distributed strictly on an "as-is", "as-available", "no-cost", and "no-warranty" basis. If specific data or records are not present on one of the open data distribution platforms, they are considered unavailable for distribution. The Kentucky Geography Network assumes no obligation to source, generate, or provide missing information. This policy does not affect one's rights under the Kentucky Open Records Act.
+Data is distributed strictly on an "as-is", "as-available", "no-cost", and "no-warranty" basis. If specific data or records are not present on one of the open data distribution platforms, they are considered unavailable for distribution. The Kentucky Geography Network assumes no obligation to source, generate, or provide missing information. This policy does not affect your rights under the Kentucky Open Records Act.
 
 ## Warranty and Liability
 
