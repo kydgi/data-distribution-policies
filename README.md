@@ -23,8 +23,6 @@ Looking for Kentucky geospatial data or licensing information? Start with these 
 - **[KyGovMaps Open Data Portal](https://opengisdata.ky.gov/)**: The Commonwealth of Kentucky's authoritative datasets and services, searchable by keyword or location.
 - **[KyFromAbove on AWS Registry of Open Data](https://registry.opendata.aws/kyfromabove)**: statewide aerial photography, lidar, and elevation data.
 
-**Is the data I need available?** If it is on one of these sites, yes. If you can't find it on either one, we do not have it available for distribution, and we are unable to create, locate, or custom-process data on request.
-
 **What license applies?** KyFromAbove data on AWS is dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). For KyGovMaps, the license is listed on each item's page and varies by dataset. Please review it before use, as some licenses require attribution or have other conditions.
 
 **Found our data somewhere else?** If you found it through ArcGIS Online or one of our web services, please refer to these two sites for the current metadata and license.
