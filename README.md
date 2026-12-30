@@ -77,4 +77,4 @@ ArcGIS Online is utilized by DGI to host and distribute data and services to the
 
 ### Box Download Platform
 
-Certain datasets and resources are available for download through the Box platform. These datasets are provided as-is, without warranty, and may contain descriptive metadata, based on the type of file downloaded. Unless otherwise specified, the license for Box downloads is Creative Commons CC0 1.0 Universal [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), Public Domain Dedication.
+Certain datasets and resources are available for direct download through the Box platform. These datasets are provided as-is, without warranty, and may contain descriptive metadata, based on the type of file downloaded. Unless otherwise specified, the license for Box downloads is Creative Commons CC0 1.0 Universal [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), Public Domain Dedication. The Box Download Platform is designed to limit search capabilities, and users are encouraged to visit KyGovMaps Open Data Portal or KyFromAbove on AWS Registry of Open Data for authoritative metadata and licensing information.
