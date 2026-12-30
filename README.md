@@ -12,15 +12,16 @@
         - [KyFromAbove on AWS Registry of Open Data](#kyfromabove-on-aws-registry-of-open-data)
         - [KyGISServer & KyRaster Web Services](#kygisserver--kyraster-web-services)
         - [ArcGIS Online](#arcgis-online)
+        - [Box Download Platform](#box-download-platform)
 
 <!-- /TOC -->
 
 ## Start Here
 
-Looking for Kentucky geospatial data or licensing information? Start with these two sites, where our publicly available geospatial data can be accessed and downloaded at no cost, with no login or request form:
+Looking for Kentucky geospatial data or licensing information? Start with these two sites, where our publicly available geospatial data can be downloaded at no cost, with no login or request form:
 
 - **[KyGovMaps Open Data Portal](https://opengisdata.ky.gov/)**: The Commonwealth of Kentucky's authoritative datasets and services, searchable by keyword or location.
-- **[KyFromAbove](https://registry.opendata.aws/kyfromabove)**: statewide aerial photography, lidar, and elevation data.
+- **[KyFromAbove on AWS Registry of Open Data](https://registry.opendata.aws/kyfromabove)**: statewide aerial photography, lidar, and elevation data.
 
 **Is the data I need available?** If it is on one of these sites, yes. If you can't find it on either one, we do not have it available for distribution, and we are unable to create, locate, or custom-process data on request.
 
@@ -75,3 +76,7 @@ DGI maintains two dedicated ArcGIS Server instances that provide access to KyFro
 ### ArcGIS Online
 
 ArcGIS Online is utilized by DGI to host and distribute data and services to the KyGovMaps Open Data Portal. However, users may discover and access data and services directly through ArcGIS Online, e.g., via ArcGIS Online search or through the ArcGIS Online REST API. Current metadata and licensing information cannot be determined from ArcGIS Online alone in some cases. Visit KyGovMaps Open Data Portal or KyFromAbove on AWS Registry of Open Data for authoritative metadata and licensing information.
+
+### Box Download Platform
+
+Certain datasets and resources are available for download through the Box platform. These datasets are provided as-is, without warranty, and may contain descriptive metadata, based on the type of file downloaded. Unless otherwise specified, the license for Box downloads is Creative Commons CC0 1.0 Universal [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), Public Domain Dedication.
